@@ -1,0 +1,20 @@
+let arr = ["Ramesh",25,"Male",true];
+console.log(arr);
+arr.push("Raju",26,"Male",false);
+console.log(arr);
+arr.pop();
+console.log(arr);
+arr.pop();
+console.log(arr);
+arr.pop();
+arr.pop();
+console.log(arr);
+arr.pop();
+console.log(arr);
+arr.unshift("rakesh");
+arr.unshift("rao");
+console.log(arr);
+console.log(arr.slice(1,3));
+console.log(arr.splice(1,2))
+console.log(arr.splice(1,0,25,85))
+console.log(arr);
